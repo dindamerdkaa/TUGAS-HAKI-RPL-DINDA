@@ -1,9 +1,9 @@
 <h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
-Disusun Oleh:
-● Nama Siswa: Dinda Merdekawati
+<p>Disusun Oleh:</p>
+<p>● Nama Siswa: Dinda Merdekawati
 ● Kelas / Jurusan: XI RPL 1
 ● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)
-● Tanggal Penyelesaian: 18 November 2026
+● Tanggal Penyelesaian: 18 November 2026</p>
 A. Identitas Produk Perangkat Lunak
 1. Nama Aplikasi / Software: Stok HF Florist
 2. Kategori Produk: Aplikasi Pengelola Stok Barang UMKM Berbasis Web
