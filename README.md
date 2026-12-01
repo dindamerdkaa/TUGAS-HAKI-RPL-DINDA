@@ -5,14 +5,14 @@
 ● Kelas / Jurusan: XI RPL 1<br>
 ● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
 ● Tanggal Penyelesaian: 18 November 2026</p>
-A. Identitas Produk Perangkat Lunak
-1. Nama Aplikasi / Software: Stok HF Florist
-2. Kategori Produk: Aplikasi Pengelola Stok Barang UMKM Berbasis Web
+<h2>A. Identitas Produk Perangkat Lunak</h2>
+<p>1. Nama Aplikasi / Software: Stok HF Florist<br>
+2. Kategori Produk: Aplikasi Pengelola Stok Barang UMKM Berbasis Web<br>
 3. Deskripsi Singkat Fungsi Aplikasi:
 Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu
 pengelolaan persediaan barang pada usaha florist. Aplikasi ini menyediakan fitur login,
 dashboard untuk memantau jumlah stok, menambahkan stok, mengurangi stok, dan
-mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.
+mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</p>
 B. Analisis Perlindungan HAKI Produk
 1. Hak Cipta (Copyright):
 ○ Objek Yang Dilindungi:
