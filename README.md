@@ -1,1 +1,31 @@
-# TUGAS-HAKI-RPL-DINDA
+<h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
+Disusun Oleh:
+● Nama Siswa: Dinda Merdekawati
+● Kelas / Jurusan: XI RPL 1
+● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)
+● Tanggal Penyelesaian: 18 November 2026
+A. Identitas Produk Perangkat Lunak
+1. Nama Aplikasi / Software: Stok HF Florist
+2. Kategori Produk: Aplikasi Pengelola Stok Barang UMKM Berbasis Web
+3. Deskripsi Singkat Fungsi Aplikasi:
+Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu
+pengelolaan persediaan barang pada usaha florist. Aplikasi ini menyediakan fitur login,
+dashboard untuk memantau jumlah stok, menambahkan stok, mengurangi stok, dan
+mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.
+B. Analisis Perlindungan HAKI Produk
+1. Hak Cipta (Copyright):
+○ Objek Yang Dilindungi:
+■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmuka
+pengguna (frontend) dan Cloud Supabase untuk mengelola serta
+menyimpan data (backend).
+■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file
+layout, skema warna, dan ikon kustom).
+■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stok
+barang.
+○ Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hak
+dilindungi undang-undang.
+2. Merek (Trademark):
+○ Nama Brand: StokHf Florist
+○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan
+kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
+FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.
