@@ -20,11 +20,11 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 
 <h3>1. Hak Cipta (Copyright):</h3>
 <p><b>○ Objek Yang Dilindungi:</b><br>
-■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmuka
+  ■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmuka
 pengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).<br>
-■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file
+  ■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file
 layout, skema warna, dan ikon kustom).<br>
-■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stok
+  ■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stok
 barang.</p>
 <p><b>○ Pernyataan Hak Cipta:</b><br>
 Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hak
@@ -36,6 +36,8 @@ dilindungi undang-undang.</p>
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
 <img src="logoHF.jpeg" alt="Logo Aplikasi" width="300" height="300">
+<br>
+Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.
 
 
 </p>
