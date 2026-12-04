@@ -24,8 +24,8 @@ Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hak
 dilindungi undang-undang.</p>
 
 <h2>2. Merek (Trademark):</h2>
-<p><b>○ Nama Brand:</b> StokHf Florist</p>
-<p><b>○ Logo & Elemen Visual:</b> Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
+<p><b>○ Nama Brand:</b> StokHf Florist<br>
+<b>○ Logo & Elemen Visual:</b> Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
 <p><img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200"></p>
