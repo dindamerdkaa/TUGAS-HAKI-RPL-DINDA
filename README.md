@@ -18,7 +18,7 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 
 <h2>B. Analisis Perlindungan HAKI Produk</h2>
 
-<h3>>1. Hak Cipta (Copyright):</h3>
+<h3>1. Hak Cipta (Copyright):</h3>
 <p><b>○ Objek Yang Dilindungi:</b><br>
 ■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmukapengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).<br>
 ■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (filelayout, skema warna, dan ikon kustom).<br>
@@ -27,8 +27,10 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hakdilindungi undang-undang.</p>
 
 <h3>2. Merek (Trademark):</h3>
-<p>○ Nama Brand: StokHf Florist<br>
-○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HFFLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
+<p>○ Nama Brand: StokHf Florist</p>
+<p>○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HFFLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
+
+<img src="hfFlorist.jpg"alt="Logo Aplikasi" width="300" height="300">
 
 
 </p>
