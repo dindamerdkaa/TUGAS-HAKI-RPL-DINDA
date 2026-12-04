@@ -29,7 +29,7 @@ dilindungi undang-undang.</p>
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
 <p><img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200"></p>
-<p>Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
+<p>○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
 
 
 </p>
