@@ -1,8 +1,8 @@
 <h1>DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 
-<p>Disusun Oleh:
-<br>
-Nama Siswa: Dinda Merdekawati<br>
+<p>Disusun Oleh:</p>
+
+<p>Nama Siswa: Dinda Merdekawati<br>
 Kelas / Jurusan: XI RPL 1<br>
 Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
 Tanggal Penyelesaian: 18 November 2026</p>
