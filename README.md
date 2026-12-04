@@ -1,7 +1,7 @@
 <h1>DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 
 <h1>A. Identitas Produk Perangkat Lunak</h1>
-<p><b>1. Nama Aplikasi / Software:</b>Stok HF Florist<br>
+<p><b>1. Nama Aplikasi / Software:</b> Stok HF Florist<br>
 <b>2. Kategori Produk:</b> Aplikasi Pengelola Stok Barang UMKM Berbasis Web<br>
 <b>3. Deskripsi Singkat Fungsi Aplikasi:</b>
 Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu
