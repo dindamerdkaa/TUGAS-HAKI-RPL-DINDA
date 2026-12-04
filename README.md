@@ -2,10 +2,10 @@
 
 <p>Disusun Oleh:
 <br>
-● Nama Siswa: Dinda Merdekawati<br>
-● Kelas / Jurusan: XI RPL 1<br>
-● Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
-● Tanggal Penyelesaian: 18 November 2026</p>
+Nama Siswa: Dinda Merdekawati<br>
+Kelas / Jurusan: XI RPL 1<br>
+Mata Pelajaran: Konsentrasi Keahlian RPL (PKK)<br>
+Tanggal Penyelesaian: 18 November 2026</p>
 
 <h2>A. Identitas Produk Perangkat Lunak</h2>
 <p>1. Nama Aplikasi / Software: Stok HF Florist<br>
@@ -19,11 +19,12 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 <h2>B. Analisis Perlindungan HAKI Produk</h2>
 
 <h3>>1. Hak Cipta (Copyright):</h3>
-<p><b>Objek Yang Dilindungi:</b><br>
+<p><b>○ Objek Yang Dilindungi:</b><br>
 ■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmukapengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).<br>
 ■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (filelayout, skema warna, dan ikon kustom).<br>
 ■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stokbarang.<br>
-<b>Pernyataan Hak Cipta:</b> Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hakdilindungi undang-undang.</p>
+<b>○ Pernyataan Hak Cipta:</b><br>
+Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hakdilindungi undang-undang.</p>
 
 <h3>2. Merek (Trademark):</h3>
 <p>○ Nama Brand: StokHf Florist<br>
