@@ -13,12 +13,12 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 
 <h2>1. Hak Cipta (Copyright):</h2>
 <p><b>○ Objek Yang Dilindungi:</b><br>
-<p style="margin-left: 20px;"■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmuka
-pengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).><br>
+  ■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmuka
+pengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).<br>
   ■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file
 layout, skema warna, dan ikon kustom).<br>
   ■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stok
-barang.</p></p>
+barang.</p>
 <p><b>○ Pernyataan Hak Cipta:</b><br>
 Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hak
 dilindungi undang-undang.</p>
