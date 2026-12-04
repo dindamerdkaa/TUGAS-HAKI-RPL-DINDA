@@ -1,9 +1,9 @@
 <h1>DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 
 <h1>A. Identitas Produk Perangkat Lunak</h1>
-<p>1. Nama Aplikasi / Software: Stok HF Florist<br>
-2. Kategori Produk: Aplikasi Pengelola Stok Barang UMKM Berbasis Web<br>
-3. Deskripsi Singkat Fungsi Aplikasi:
+<p><b>1. Nama Aplikasi / Software: Stok HF Florist</b><br>
+<b>2. Kategori Produk:</b> Aplikasi Pengelola Stok Barang UMKM Berbasis Web<br>
+<b>3. Deskripsi Singkat Fungsi Aplikasi:</b>
 Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu
 pengelolaan persediaan barang pada usaha florist. Aplikasi ini menyediakan fitur login,
 dashboard untuk memantau jumlah stok, menambahkan stok, mengurangi stok, dan
@@ -24,12 +24,12 @@ Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hak
 dilindungi undang-undang.</p>
 
 <h2>2. Merek (Trademark):</h2>
-<p>○ Nama Brand: StokHf Florist</p>
-<p>○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
+<p><b>○ Nama Brand:</b> StokHf Florist</p>
+<p><b>○ Logo & Elemen Visual:</b> Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
 <p><img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200"></p>
-<p>○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
+<p><b>○ Fungsi Perlindungan:</b> Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
 
 
 </p>
