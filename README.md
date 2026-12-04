@@ -33,9 +33,8 @@ dilindungi undang-undang.</p>
 <h3>2. Merek (Trademark):</h3>
 <p>○ Nama Brand: StokHf Florist</p>
 <p>○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
-FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
-
-<img src="logoHF.jpeg" alt="Logo Aplikasi" width="100" height="100">
+FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
+<img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200">
 <br>
 <p>Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
 
