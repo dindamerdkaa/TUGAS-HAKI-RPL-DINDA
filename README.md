@@ -1,4 +1,4 @@
-<h1>DRAF DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
+<h1>DOKUMEN LEGALITAS & KLAIM HAKI PRODUK DIGITAL</h1>
 
 <p>Disusun Oleh:
 <br>
@@ -22,8 +22,8 @@ mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.</
 <p><b>○ Objek Yang Dilindungi:</b><br>
 ■ Kode Sumber (Source Code) HTML, CSS, dan JavaScript untuk antarmukapengguna (frontend) dan Cloud Supabase untuk mengelola serta menyimpan data (backend).<br>
 ■ Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (filelayout, skema warna, dan ikon kustom).<br>
-■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stokbarang.<br>
-<b>○ Pernyataan Hak Cipta:</b><br>
+■ Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk stokbarang.</p>
+<p><b>○ Pernyataan Hak Cipta:</b><br>
 Hak Cipta © 2026 oleh Dinda Merdekawati. Seluruh hakdilindungi undang-undang.</p>
 
 <h3>2. Merek (Trademark):</h3>
