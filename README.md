@@ -28,8 +28,7 @@ dilindungi undang-undang.</p>
 <p>○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
-<img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200">
-<br>
+<p><img src="logoHF.jpeg" alt="Logo Aplikasi" width="200" height="200"></p>
 <p>Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.</p>
 
 
