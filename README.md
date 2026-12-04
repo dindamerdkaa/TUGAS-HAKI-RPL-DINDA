@@ -35,7 +35,7 @@ dilindungi undang-undang.</p>
 <p>○ Logo & Elemen Visual: Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya dan nuansa latar coklat yang netral, serta tulisan “STOK HF
 FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.<br>
 
-<img src="logoHF.jpg" alt="Logo Aplikasi" width="300" height="300">
+<img src="logoHF.jpeg" alt="Logo Aplikasi" width="300" height="300">
 
 
 </p>
